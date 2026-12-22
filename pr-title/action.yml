@@ -1,0 +1,16 @@
+name: Conventional PR title
+description: Fail when the pull request title is not a Conventional Commit subject.
+author: 8beets
+runs:
+  using: composite
+  steps:
+    - name: Validate the squash commit subject
+      shell: bash
+      env:
+        TITLE: ${{ github.event.pull_request.title }}
+      run: |
+        pattern='^(build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test)(\([[:alnum:]_./-]+\))?!?: [^[:space:]]'
+        if ! [[ "$TITLE" =~ $pattern ]]; then
+          echo "::error::Use a Conventional Commit title such as feat(client): support pagination"
+          exit 1
+        fi
