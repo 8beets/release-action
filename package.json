@@ -2,7 +2,7 @@
   "name": "release-action",
   "private": true,
   "type": "module",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "engines": {
     "node": ">=26.13"
   },

@@ -107,4 +107,4 @@ jobs:
 Run `npm ci --ignore-scripts` and `npm test` with Node 26.13 or later. The tests release a throwaway repository
 against a local stand-in for the GitHub API. Merging to `main` releases this action with itself.
 
-Licensed under [Apache-2.0](LICENSE).
+Licensed under [MIT](LICENSE).
