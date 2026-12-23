@@ -1,6 +1,6 @@
 # Release action
 
-[![CI](https://github.com/8beets/release-action/actions/workflows/ci.yml/badge.svg)](https://github.com/8beets/release-action/actions/workflows/ci.yml)
+[![Release](https://github.com/8beets/release-action/actions/workflows/release.yml/badge.svg)](https://github.com/8beets/release-action/actions/workflows/release.yml)
 
 Release a repository from its [Conventional Commits](https://www.conventionalcommits.org/) with
 [semantic-release](https://github.com/semantic-release/semantic-release). The action tags the checked-out commit on
