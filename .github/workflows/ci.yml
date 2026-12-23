@@ -18,6 +18,9 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      - name: Check the commits
+        if: github.event_name == 'pull_request'
+        uses: $/commits
       # semantic-release never releases from a pull request, so there this only checks that the action starts.
       - name: Run the action without releasing
         if: github.event_name == 'pull_request'

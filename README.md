@@ -102,6 +102,20 @@ jobs:
       - uses: 8beets/release-action/pr-title@<commit>
 ```
 
+## Pull request commits
+
+`commits` fails when a commit of the pull request is not a Conventional Commit, which matters when you merge without
+squashing, because each commit then counts for the release. Merge commits are left out. It needs the full history.
+
+```yaml
+      - uses: actions/checkout@<commit>
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - if: github.event_name == 'pull_request'
+        uses: 8beets/release-action/commits@<commit>
+```
+
 ## Development
 
 Run `npm ci --ignore-scripts` and `npm test` with Node 26.13 or later. The tests release a throwaway repository
