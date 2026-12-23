@@ -1,0 +1,9 @@
+name: Conventional commits
+description: Fail when a commit of the pull request is not a Conventional Commit.
+author: 8beets
+runs:
+  using: composite
+  steps:
+    - name: Validate the commit subjects
+      shell: bash
+      run: bash "$GITHUB_ACTION_PATH/check.sh"
